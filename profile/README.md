@@ -1,6 +1,6 @@
 # Suisan-dev
 
-[Suisan-neki](https://github.com/Suisan-neki)が個人で開発しているプロダクトと、関連するリポジトリを置いているOrganizationです。
+[Suisan-neki](https://github.com/Suisan-neki)が最近触ってるリポジトリはここに移している！
 
 医療情報やネットワークに関心があり、現在はソフトウェアの検証基盤を中心に開発しています。
 
